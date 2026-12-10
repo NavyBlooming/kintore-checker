@@ -153,8 +153,9 @@
   .move.core .move-name { color: var(--ph2); }
   .move-n small { font-weight: 400; font-size: 0.74rem; color: var(--muted); margin-left: 1px; }
   .move-sets { font-size: 0.72rem; color: var(--warn); font-variant-numeric: tabular-nums; }
-  .move-note .how { color: var(--accent); text-decoration: none; white-space: nowrap; margin-left: 2px; }
-  .move-note .how:active { opacity: 0.6; }
+  /* 種目名がそのまま、やり方の動画へのリンク */
+  .move-name .how { color: inherit; text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 3px; }
+  .move-name .how:active { opacity: 0.6; }
   .move-how { font-size: 0.72rem; color: var(--muted); margin-top: 3px; line-height: 1.5; }
   .move-how b { font-weight: 500; color: var(--fg, inherit); margin-right: 6px; font-size: 0.68rem; letter-spacing: 0.04em; }
   .unit { display: inline-block; vertical-align: 1px; font-size: 0.62rem; font-weight: 500; line-height: 1; padding: 3px 6px; border-radius: 999px; border: 1px solid var(--muted); color: var(--muted); margin-left: 4px; }

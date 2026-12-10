@@ -107,9 +107,9 @@
     {
       id: "back", label: "背中の日", core: CORE.birddog,
       moves: [
-        { id: "row", name: "ベントオーバーローイング", reps: 60, note: "左右30回ずつ。ペットボトルを持つ",
-          step: "片手と片膝を台について上体を前に倒し、ペットボトルを持った腕を下に垂らしてから、肘を天井へ引き上げる。",
-          count: "引き上げて下ろすまでが1回。片方30回やってから反対側。",
+        { id: "row", name: "ベントオーバーローイング", reps: 30, note: "両手にペットボトルを持つ",
+          step: "足を腰幅に開いて膝を軽く曲げ、背すじを伸ばしたまま、お尻を後ろへ引いて上体を前に倒す。腕を下に垂らしたところから、肩甲骨を寄せて両肘を後ろへ引き、ボトルをおへその横まで引き上げる。背中は丸めない。",
+          count: "引き上げて下ろすまでが1回。両手同時に30回。",
           how: howTo("ベントオーバーローイング 背中") },
         { id: "backext", name: "バックエクステンション", reps: 30, note: "うつ伏せから上体を反らす",
           step: "うつ伏せになり、上体をゆっくり反らして持ち上げてから下ろす。反らしすぎない。",
@@ -1720,11 +1720,10 @@
       return '<div class="move' + (m.isCore ? " core" : "") + '" data-move="' + m.id + '">' +
         (m.isCore ? '<div class="core-label">締めの体幹</div>' : "") +
         '<div class="move-top"><div>' +
-        '<div class="move-name">' + m.name +
+        '<div class="move-name">' +
+        (m.how ? '<a class="how" href="' + m.how + '" target="_blank" rel="noopener">' + m.name + "</a>" : m.name) +
         (m.sec ? ' <span class="unit sec">秒キープ</span>' : ' <span class="unit">回数</span>') + "</div>" +
-        '<div class="move-note">' + m.note +
-        (m.how ? ' <a class="how" href="' + m.how + '" target="_blank" rel="noopener">やり方 ↗</a>' : "") +
-        "</div>" +
+        '<div class="move-note">' + m.note + "</div>" +
         (m.step ? '<div class="move-how"><b>手順</b>' + m.step + "</div>" : "") +
         (m.count ? '<div class="move-how"><b>数え方</b>' + m.count + "</div>" : "") +
         (settings.debug && n > 0
